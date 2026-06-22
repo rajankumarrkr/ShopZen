@@ -86,7 +86,26 @@ cd shopzen
 
 # 2. Install dependencies
 npm install
+
+# 3. Set up environment variables
+cp .env.example .env
 ```
+
+---
+
+## 🔧 Environment Setup
+
+Create a `.env` file in the root directory (based on `.env.example`):
+
+```ini
+VITE_API_URL=https://fakestoreapi.com
+```
+
+### Fallback Behavior
+If `VITE_API_URL` is not defined in the environment, the application will gracefully fall back to the public FakeStore API (`https://fakestoreapi.com`) automatically.
+
+### Production/Vercel Configuration
+When deploying to platforms like Vercel or Netlify, add `VITE_API_URL` as an Environment Variable in the deployment settings page.
 
 ---
 
@@ -100,7 +119,7 @@ npm run dev
 npm run lint
 ```
 
-The app will be available at **http://localhost:5173**
+The app will be available at **http://localhost:3000**
 
 ---
 

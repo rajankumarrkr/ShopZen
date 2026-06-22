@@ -5,7 +5,7 @@
  * can surface a user-friendly message.
  */
 
-const BASE_URL = 'https://fakestoreapi.com';
+const BASE_URL = import.meta.env.VITE_API_URL || 'https://fakestoreapi.com';
 
 /**
  * Generic fetch wrapper that validates the response and returns JSON.
