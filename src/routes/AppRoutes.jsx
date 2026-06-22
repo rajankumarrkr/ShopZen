@@ -1,9 +1,4 @@
-/**
- * AppRoutes.jsx
- *
- * Defines the client-side route tree.
- * All pages share the persistent <Navbar> layout.
- */
+
 
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import Navbar from '../components/Navbar';

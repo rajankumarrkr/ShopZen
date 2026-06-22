@@ -1,17 +1,4 @@
-/**
- * CartItem.jsx
- *
- * Renders a single item row inside the Cart page with:
- *  - Product thumbnail
- *  - Title + category
- *  - Unit price
- *  - Quantity controls (−  qty  +)
- *  - Line total
- *  - Remove button
- *
- * Props:
- *  - item {Object}  cart item (product fields + quantity)
- */
+
 
 import useCart from '../hooks/useCart';
 import { formatPrice, truncateText, toTitleCase } from '../utils/helpers';

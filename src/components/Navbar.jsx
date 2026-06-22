@@ -1,12 +1,4 @@
-/**
- * Navbar.jsx
- *
- * Fixed top navigation bar with:
- *  - ShopZen brand logo
- *  - Home and Cart links with active-state highlighting
- *  - Animated cart item count badge
- *  - Smooth backdrop-blur glass effect
- */
+
 
 import { Link, useLocation } from 'react-router-dom';
 import useCart from '../hooks/useCart';

@@ -1,17 +1,4 @@
-/**
- * ProductCard.jsx
- *
- * Displays a single product with:
- *  - Category badge
- *  - Hover-zoom product image
- *  - Star rating + review count
- *  - Truncated title & description
- *  - Price (gradient)
- *  - Add to Cart / Added button (with checkmark)
- *
- * Props:
- *  - product {Object}  FakeStore API product object
- */
+
 
 import { useState } from 'react';
 import useCart from '../hooks/useCart';

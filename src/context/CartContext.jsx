@@ -1,14 +1,3 @@
-/**
- * CartContext.jsx
- *
- * Provides global cart state via React Context + useReducer.
- * Cart is automatically persisted to / restored from localStorage.
- *
- * Exported:
- *  - CartProvider  — wrap the app with this
- *  - CartContext   — consumed internally by useCart hook
- */
-
 import { createContext, useReducer, useEffect } from 'react';
 import { getCartFromLocalStorage, saveCartToLocalStorage } from '../utils/helpers';
 

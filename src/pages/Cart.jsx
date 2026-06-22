@@ -1,13 +1,4 @@
-/**
- * Cart.jsx
- *
- * Shopping cart page with:
- *  - List of CartItem rows
- *  - Order summary sidebar (subtotal, shipping, tax, grand total)
- *  - Clear cart button with confirmation
- *  - Empty cart illustration when no items
- *  - "Continue Shopping" CTA
- */
+
 
 import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';

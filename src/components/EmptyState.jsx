@@ -1,16 +1,4 @@
-/**
- * EmptyState.jsx
- *
- * Versatile empty / error state component.
- *
- * Props:
- *  - type    {'cart'|'search'|'error'}  determines icon + messaging
- *  - message {string}                   optional override message
- *  - onAction {fn}                      optional CTA callback
- *  - actionLabel {string}               CTA button text
- */
 
-/* ── Inline SVG illustrations ─────────────────────────────────────────────── */
 const CartIllustration = () => (
   <svg viewBox="0 0 120 120" fill="none" className="w-32 h-32 opacity-80">
     {/* Bag */}

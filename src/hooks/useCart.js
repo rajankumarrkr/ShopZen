@@ -1,12 +1,4 @@
-/**
- * useCart.js
- *
- * Custom hook that exposes the CartContext value.
- * Throws a descriptive error if used outside <CartProvider>.
- *
- * Usage:
- *   const { cart, addToCart, totalItems, ... } = useCart();
- */
+
 
 import { useContext } from 'react';
 import { CartContext } from '../context/CartContext';

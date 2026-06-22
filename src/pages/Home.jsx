@@ -1,14 +1,4 @@
-/**
- * Home.jsx
- *
- * Product listing page:
- *  - Hero banner with animated gradient headline
- *  - Real-time search + category filter (SearchBar)
- *  - Skeleton loaders while fetching (Loader)
- *  - Responsive product grid (ProductCard)
- *  - Error and empty states (EmptyState)
- *  - "No results" state when filters produce nothing
- */
+
 
 import { useState, useEffect, useMemo, useCallback } from 'react';
 import { fetchProducts } from '../services/productService';

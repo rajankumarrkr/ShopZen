@@ -1,14 +1,4 @@
-/**
- * SearchBar.jsx
- *
- * Real-time search input + category filter tabs.
- * Props:
- *  - query      {string}   current search text
- *  - onQuery    {fn}       called with new text on every keystroke
- *  - categories {string[]} list of category strings from API
- *  - selected   {string}   currently active category ('all' or a slug)
- *  - onCategory {fn}       called with category slug when a tab is clicked
- */
+
 
 import { toTitleCase } from '../utils/helpers';
 

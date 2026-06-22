@@ -1,14 +1,5 @@
-/**
- * Loader.jsx
- *
- * Renders a responsive grid of animated skeleton cards
- * to fill the screen while products are being fetched.
- *
- * Props:
- *  - count {number} how many skeleton cards to show (default 8)
- */
 
-/* ── Single skeleton card ─────────────────────────────────────────────────── */
+
 const SkeletonCard = () => (
   <div className="bg-[#1a1b2e] border border-[#2a2b3d] rounded-2xl overflow-hidden">
     {/* Image placeholder */}

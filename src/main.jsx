@@ -1,7 +1,4 @@
-/**
- * main.jsx
- * Application entry point — mounts React into the DOM.
- */
+
 
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';

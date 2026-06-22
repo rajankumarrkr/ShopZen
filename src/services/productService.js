@@ -1,9 +1,4 @@
-/**
- * productService.js
- * Centralised service for all FakeStore API requests.
- * Every function throws a descriptive Error on HTTP failure so callers
- * can surface a user-friendly message.
- */
+
 
 const BASE_URL = import.meta.env.VITE_API_URL || 'https://fakestoreapi.com';
 
